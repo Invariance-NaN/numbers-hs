@@ -21,7 +21,7 @@ common warnings
 
 library
     import: warnings
-    exposed-modules: Numbers.Nat
+    exposed-modules: Numbers.Nat Numbers.Int
     -- other-modules:
     -- other-extensions:
     build-depends: base ^>=4.20.2.0
@@ -31,7 +31,7 @@ library
 test-suite numbers-hs-test
     import: warnings
     default-language: GHC2024
-    other-modules: Numbers.Nat.Test
+    other-modules: Numbers.Nat.Test Numbers.Int.Test
     -- other-extensions:
     type: exitcode-stdio-1.0
     hs-source-dirs: test
